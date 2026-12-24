@@ -62,6 +62,17 @@ for col, station in zip(cols, stations):
             )
 
 st.divider()
+
+# Single banner picture directly under the title (change .jpg to .png if needed)
+banner_path = Path("banner.jpg")
+if banner_path.exists():
+  try:
+    st.image(str(banner_path), use_container_width=True)
+  except Exception as e:
+    st.warning(f"Could not display banner image: {e}")
+
+st.divider()
+
 st.info(
     "Each station runs on its own Streamlit app so caching and rate-limit cooldowns "
     "stay isolated per feed."
