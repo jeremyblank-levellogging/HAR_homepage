@@ -9,6 +9,11 @@ st.set_page_config(
 st.title("🌊 HAR Project - Flash Flood Monitoring")
 st.caption("Central portal for live water-level and stream monitoring dashboards")
 
+# Single banner picture directly under the title
+banner_path = Path("assets/banner.jpg")
+if banner_path.exists():
+    st.image(str(banner_path), use_container_width=True)
+
 st.divider()
 
 stations = [
