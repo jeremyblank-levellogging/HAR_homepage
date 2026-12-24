@@ -6,7 +6,7 @@ st.set_page_config(
     layout="wide",
 )
 
-st.title("🌊 Project - Flash Flood Monitoring")
+st.title("🌊 HAR Project - Flash Flood Monitoring")
 st.caption("Central portal for live water-level and stream monitoring dashboards")
 
 st.divider()
